@@ -53,6 +53,7 @@ export function montarCuestionario(el, qs, { mode, onFinish, from } = {}) {
   el.addEventListener('change', contar);
   contar();
   $('[data-act="grade"]', el).addEventListener('click', (e) => {
+    globalThis.gcEvento?.('cuestionario', location.hash.slice(2));
     let ok = 0;
     const porModulo = {};
     const sumar = (q, bien) => { ok += bien; const r = (porModulo[q.module] ||= { ok: 0, n: 0 }); r.n++; if (bien) r.ok++; };
