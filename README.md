@@ -45,6 +45,10 @@ Los ids de las lecciones y el orden de sus preguntas son los que guardan el prog
 
 ## También probá
 
+### 1.er año
+
+- [Proyectando Ando](https://franco704.github.io/proyectando-ando/): Álgebra y Geometría Analítica ([repositorio](https://github.com/Franco704/proyectando-ando))
+
 ### 2.º año
 
 - [Integrando Ando](https://franco704.github.io/integrando-ando/): Análisis Matemático II ([repositorio](https://github.com/Franco704/integrando-ando))
